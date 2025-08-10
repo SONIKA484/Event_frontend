@@ -1,0 +1,120 @@
+/* Background */
+.eventform-bg {
+  background-image: url("/event-images.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start; /* keep content near top */
+  justify-content: center;
+  padding-top: 40px; /* space from top */
+}
+
+/* Container for entire app */
+.container {
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+/* App Title */
+h1 {
+  color: #000;
+  border-bottom: 2px solid #2196F3;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* ================= Event Form ================= */
+.eventform-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.eventform {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+
+.eventform h2 {
+  margin-top: 5px; /* move Add Event up */
+  text-align: center;
+  font-weight: bold;
+}
+
+.eventform input,
+.eventform textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* Buttons (common) */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* ================= Event List ================= */
+.event-list-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.event-list-container {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+}
+
+.event-list-container h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.event-item {
+  background: rgba(255, 255, 255, 0.85);
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.event-item button {
+  margin-top: 5px;
+  background-color: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.event-item button:hover {
+  background-color: #cc0000;
+}
